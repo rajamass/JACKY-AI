@@ -1,48 +1,249 @@
+<div align="center">
+
 # JACKY AI
 
-**Talk to your PC. It talks back.**
+### Talk to your PC. It talks back.
 
-🌐 **Website: [https://jacky-ai.netlify.app](https://jacky-ai.netlify.app)**
+**Voice AI for Windows · English · தமிழ்**
 
-## What is JACKY AI?
+[![Website](https://img.shields.io/badge/Website-jacky--ai.netlify.app-ff4d8d?style=for-the-badge)](https://jacky-ai.netlify.app)
+[![Download](https://img.shields.io/badge/Download-Free-8b5cf6?style=for-the-badge)](https://jacky-ai.netlify.app/#download)
+[![Licence](https://img.shields.io/badge/Licence-GPL--3.0-blue?style=for-the-badge)](#licence)
 
-JACKY AI is a voice assistant for **Windows 10/11**, with companion apps for **Android phone and tablet**. It speaks **English and Tamil** and answers out loud through **Google Gemini Live** — say what you need, and the right panel floats up to do it.
+🌐 **Website: [https://jacky-ai.netlify.app](https://jacky-ai.netlify.app)** · ⬇️ **[Download](https://jacky-ai.netlify.app/#download)** · 🎬 **[Demo films](https://jacky-ai.netlify.app/#demo)**
 
-## Key features
+![JACKY AI Prism workspace](https://jacky-ai.netlify.app/img/prism-home.webp)
 
-- **120+ Prism panels** — a dark glass workspace with a living orb at its centre
-- **Living orb with 5 voice states** — standby, listening, thinking, processing and speaking, plus a Dynamic Island when minimised
-- **Opens apps** and works across your desktop by voice
-- **Explains on-screen topics** — visual explanations with flowcharts and timelines
-- **Writes code and websites** — real files, with checks passed shown beside the core
-- **Permission-first computer control** — mouse, keyboard, screen, files, camera and mic each need your permission; a Permission Center, a red STOP button and `Ctrl+Alt+End` stop everything at any time
-- **Private by design** — keys are encrypted with Windows DPAPI and data is kept per Windows account
-- **Android companion apps** — calls, WhatsApp messages and voice notes, YouTube playback and scheduled tasks, paired with your PC by QR code
+</div>
 
-## Downloads
+> **NEW — Android app 8.6:** "Stop" works, YouTube plays, scheduled tasks. See [Chapter 08 — Download](#chapter-08--download) below.
 
-Get the latest version from the website download page:
+---
 
-**➡️ [Download JACKY AI](https://jacky-ai.netlify.app/#download)**
+## Chapter 01 — Standby: Talk to your PC. It talks back.
 
-- **Windows PC** — `JACKY_AI_Setup.exe` (Windows 10 1809+ or 11, 64-bit; no admin rights needed)
-- **Android phone / tablet** — companion APK (Android 14, 15 and 16)
+JACKY is a voice assistant for Windows. It replies aloud through Google Gemini Live, launches apps, explains things on screen and writes code — and it checks with you before touching anything.
 
-Release **v8.6** in this repository also contains the setup assets:
+- **Free · GPL-3.0**
+- **Windows 10 / 11**
+- **Android phone · tablet**
+- **English · தமிழ்**
 
-- `JACKY_AI_Setup.exe` — Windows PC setup
-- `JACKY_AI_Phone_Android16.apk` — Android phone app
+**[⬇️ Download free](https://jacky-ai.netlify.app/#download)** · **[🎬 Watch the demo](https://jacky-ai.netlify.app/#demo)**
+
+---
+
+## Chapter 02 — Listening: One orb. 120+ panels. Your whole desktop.
+
+JACKY lives in **Prism**, a dark glass workspace built around a living orb. Ask for something and the matching panel floats in — code, research, weather, news, your calendar, your phone.
+
+It speaks English and Tamil, keeps settings and keys on your own PC, and any automation stops the moment you press `Ctrl+Alt+End`.
+
+| | |
+|---|---|
+| **120+** | Panels |
+| **3** | Apps — PC, phone, tablet |
+| **28 MB** | Installer |
+| **₹0** | Free · GPL-3.0 |
+
+---
+
+## Chapter 03 — Thinking: Panels for real work
+
+Every picture below is JACKY's own interface. Panels open by voice and float above your desktop.
+
+### Visual Explain — flowcharts · timelines
+
+![Visual Explain panel](https://jacky-ai.netlify.app/img/p-visual-explain-crop.webp)
+
+### Code Workspace — edit · run
+
+![Code Workspace panel](https://jacky-ai.netlify.app/img/p-code-crop.webp)
+
+### Research — live sources
+
+![Research workspace panel](https://jacky-ai.netlify.app/img/p-research-ws-crop.webp)
+
+### Prism Workspace — the home screen
+
+![Prism workspace home screen](https://jacky-ai.netlify.app/img/prism-home.webp)
+
+### Quick Actions — one tap
+
+![Quick Actions panel](https://jacky-ai.netlify.app/img/p-quick-actions-crop.webp)
+
+---
+
+## Chapter 04 — Processing: Five states. One living core.
+
+| State | What it means |
+|---|---|
+| 🟢 **Listening** | The mic is open and the orb glows green while JACKY hears you. |
+| 🩷 **Thinking** | Pink and violet while it works out the answer or next step. |
+| 🟠 **Processing** | Amber while it runs a tool — an app, a search, a file. |
+| 🔴 **Speaking** | Orange and red while it answers out loud. |
+| 🏝️ **Dynamic Island** | Minimise JACKY and a small island at the top of the screen keeps showing its state and replies — always there. |
+
+---
+
+## Chapter 05 — Building: Watch it build, right beside the core
+
+Ask for a website, a Python script or a Java app and the work appears next to the core rather than in a panel: the files being written, the checks running on them, then the result. When it finishes, it fades away.
+
+### Writing — the real files
+
+![JACKY writing real files beside the core](https://jacky-ai.netlify.app/img/b-build.webp?v=2)
+
+### Checking — links · syntax · browser
+
+![Checks running beside the core](https://jacky-ai.netlify.app/img/b-checks.webp?v=2)
+
+### Done — verified or failed
+
+![Build finished beside the core](https://jacky-ai.netlify.app/img/b-done.webp?v=2)
+
+*Pictures from JACKY's own Prism screen during a website build. The checks are the real ones: local links, JavaScript syntax and a page load in a real browser.*
+
+### New finish — liquid glass on every button
+
+![Liquid glass buttons](https://jacky-ai.netlify.app/img/b-glass.webp?v=2)
+
+Clear, frosted buttons with a lit edge, a glossy top and a soft light that follows your pointer. They lift on hover and give a little when pressed. The core stays as it was.
+
+---
+
+## Chapter 06 — Speaking: See it move
+
+Two short films of the real app, nothing staged in an editor: the laptop with its panels, and the phone with the Dynamic Island. Watch them on the website: **[jacky-ai.netlify.app/#demo](https://jacky-ai.netlify.app/#demo)**
+
+- 💻 **Laptop · 0:49** — Core online, listening, thinking (00:00) · App launcher (00:15) · Code Studio and Code Workspace (00:19) · Computer Control (00:27) · Visual Engine and Smart Workspace (00:31) · Appearance Studio, back to the core (00:39)
+- 📱 **Phone · 1:32**
+
+*The laptop film is the real Prism interface; the voice states in it are set by the recording script, not by a live conversation.*
+
+---
+
+## Chapter 07 — Control: It asks first. Every time.
+
+Mouse, keyboard, screen, files, camera and mic each need your permission. Allow once, for the session or always — and take it back whenever you like.
+
+- Deleting files, installing software and sending messages are confirmed every time
+- A red **STOP** button appears whenever automation runs
+- `Ctrl+Alt+End` stops everything, from anywhere
+- Keys encrypted with Windows DPAPI, data kept per Windows account
+
+### When you let it drive
+
+- It looks at the screen before every step and works in any app — it finds the message box in Claude, ChatGPT or Gemini and types there, or searches in Edge
+- While it works the mouse is JACKY's, so your hand can't knock it off target. Press any key or `Esc`, or say "stop", and you have it back
+- Minimise, maximise and switch windows by voice
+- Video editing in CapCut: it reads your clips, plans the cut (trims, order, speed, music with fades, 9:16 or 16:9) and opens it as a new CapCut project. Your own projects are never changed
+
+---
+
+## Chapter 08 — Download
+
+### Phone app · since 8.1 — The Round Core
+
+The phone app opens on one round core whose colour, glow and movement follow what JACKY is really doing, driven by the live connection, your microphone and JACKY's voice.
+
+- Tap the core to talk or mute; hold it to stop everything
+- See what you said and JACKY's reply (or the last reply) under the core
+- Quick chips for the mic, the voice, STOP and common commands
+- Connection sheet: internet, Gemini key, laptop link, microphone
+- Haptic feedback and a still, low-power core when Battery Saver is on
+- Shows OFFLINE until a Gemini key or the laptop is connected
+
+### ⬇️ Get JACKY — [website download page](https://jacky-ai.netlify.app/#download)
+
+#### 🪟 Windows PC — start here
+
+**28 MB · Setup.exe**
+
+- Windows 10 (1809+) or 11, 64-bit
+- About 5.5 GB free disk space
+- No admin rights, no Python needed
+- Your own Gemini API key
+
+**[Download for Windows](https://jacky-ai.netlify.app/#download)** · [Windows setup guide](https://jacky-ai.netlify.app/#setup)
+
+`SHA-256 649b9036f388307756390e0c285aad88b6e82c5fe7a77b7b17dfac0659700f83`
+
+#### 📱 Android phone — companion
+
+**28 MB · APK**
+
+- Version 8.6 · Calls, sends, plays, schedules
+- Android 14, 15 and 16 (ready for 17)
+- Pairs with your PC by QR code
+- Allow installs from this source
+
+**[Download phone app](https://jacky-ai.netlify.app/#download)** · [Android setup guide](https://jacky-ai.netlify.app/#setup)
+
+`SHA-256 efa57aaf9b86288c9a4a30ab16e8beebf36e0d8608966c24d9c2b9c736aac395`
+
+#### 📟 Android tablet — companion
+
+**28 MB · APK**
+
+- Version 8.6 · Calls, sends, plays, schedules
+- Android 14, 15 and 16 (ready for 17)
+- Pairs with your PC by QR code
+- Same Round Core design as the phone
+
+**[Download tablet app](https://jacky-ai.netlify.app/#download)** · [Android setup guide](https://jacky-ai.netlify.app/#setup)
+
+`SHA-256 25a1ac2c47b7c75ed596f95e092bc099f3a3f579501be59cdbf9e51aa4570469`
+
+**New in Android 8.6:** say "stop" (or "niruthu", "podhum") and JACKY stops at once, then carries on normally. "Play <song> on YouTube" now really plays it. Schedule tasks — "at 7 pm call Amma", "every day at 6 am tell me the weather". Messages are written in Tanglish, differently-spelled names are matched (JACKY asks "Do you mean…?" when unsure), WhatsApp voice notes record reliably, and the app tells you when an update is ready — tap Update and it installs. Also in Android 8.5: real phone and WhatsApp calls, WhatsApp texts and voice notes, Swiggy and Zomato order tracking, phone settings step by step (never pay, delete or reset), a liquid-glass island and realme Live Alerts.
+
+> The Windows installer is not code-signed yet, so SmartScreen may warn you. Compare the file's SHA-256 with the one above before you run it.
+
+### 📦 Also in this repository — Release v8.6
+
+- [`JACKY_AI_Setup.exe`](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Setup.exe) — Windows PC setup (26.6 MB)
+- [`JACKY_AI_Phone_Android16.apk`](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Phone_Android16.apk) — Android phone app (28.7 MB)
+- Release page: [JACKY AI v8.6 — Windows Setup](https://github.com/rajamass/JACKY-AI/releases/tag/v8.6)
+
+---
+
+## Chapter 09 — Setup: Set it up, step by step
+
+Each guide on the website follows the real installer and app screens, from the first download to your first conversation: **[setup guide](https://jacky-ai.netlify.app/#setup)** (Windows · Android · Gemini API key).
+
+### Windows PC — what you need
+
+- Windows 10 (1809+) or 11, 64-bit
+- About 5.5 GB free on an NTFS drive
+- Internet during setup
+- A microphone and speakers or a headset
+- Your Gemini API key
+
+*No administrator rights. No separate Python.*
+
+1. **Download the installer** — you get `JACKY_AI_Setup.exe` (28 MB). Check it in a terminal with `certutil -hashfile JACKY_AI_Setup.exe SHA256` and compare with the SHA-256 on the download card.
+2. **Open it and pass SmartScreen** — the installer is not code-signed yet, so Windows may say "Windows protected your PC". Choose *More info*, then *Run anyway*.
+3. **Choose where to install** — setup checks your Windows version, free space and folder access, then suggests `%LOCALAPPDATA%\Programs\JACKY AI`. You can pick another folder in your own account.
+4. **Options and agreement** — desktop shortcut and Start Menu entry; optional components add offline voice typing, hand gestures and media tools (about 1 GB more). Tick the agreement so setup may download the listed Python packages from pypi.org — JACKY can't run without them, and each package is checked against a pinned SHA-256 hash.
+5. **Let it install** — setup unpacks the program, adds its own private Python runtime, downloads the packages and verifies everything. This can take several minutes. Leave *Launch JACKY AI now* ticked and press Finish.
+6. **The first-launch wizard** — your name, language (English or Tamil), speaking style, microphone and speaker, whether online services may be used, your Gemini API key and storage folder, optional integrations, and whether to start when you sign in. Close the wizard early and nothing changes — it opens again next time.
+7. **Say hello** — talk to JACKY; the orb turns green while it listens and orange while it answers. The first time JACKY needs your mouse, keyboard, screen, files, camera or microphone, the Permission Center asks you first. **Emergency stop:** `Ctrl+Alt+End` anywhere, or the red STOP button.
+8. **Repair or remove anytime** — Permission Center › App › Repair or uninstall, the Start Menu entry "Repair or Uninstall JACKY AI", or Windows Settings › Apps. Your data stays unless you tick the box and confirm twice.
+
+---
+
+## Chapter 10 — Questions: Before you install
+
+**Is JACKY free?**
+Yes — free and open source under GPL-3.0. Voice runs on your own Gemini API key from Google AI Studio, within Google's limits.
+
+More questions — why Windows warns you, where your data is kept, whether you need the phone app, and how to remove it — are answered on the website: **[jacky-ai.netlify.app/#questions](https://jacky-ai.netlify.app/#questions)**
+
+---
 
 ## Tech stack
 
-- Python
-- PySide6
-- Groq
-- Ollama
-- Gemini
-- YOLO
-- face_recognition
-- Flask
+Python · PySide6 · Groq · Ollama · Gemini · YOLO · face_recognition · Flask
 
 ## Licence
 
@@ -50,4 +251,20 @@ JACKY AI is **free and open source** under the **GPL-3.0** licence.
 
 ---
 
-🌐 [https://jacky-ai.netlify.app](https://jacky-ai.netlify.app) · English · தமிழ்
+<div align="center">
+
+### Wake the core.
+
+**[⬇️ Download for Windows](https://jacky-ai.netlify.app/#download)**
+
+A voice assistant for Windows with a living orb, 120+ panels and companion apps for your phone and tablet.
+
+**Explore:** [Core](https://jacky-ai.netlify.app/#core) · [Panels](https://jacky-ai.netlify.app/#panels) · [States](https://jacky-ai.netlify.app/#states) · [Demo](https://jacky-ai.netlify.app/#demo) · [Setup guide](https://jacky-ai.netlify.app/#setup)
+
+**Get it:** [Windows](https://jacky-ai.netlify.app/#download) · [Android phone](https://jacky-ai.netlify.app/#download) · [Android tablet](https://jacky-ai.netlify.app/#download)
+
+© 2026 JACKY AI · GPL-3.0 · English · தமிழ்
+
+🌐 **[https://jacky-ai.netlify.app](https://jacky-ai.netlify.app)**
+
+</div>
