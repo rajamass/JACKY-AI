@@ -16,10 +16,20 @@
 
 </div>
 
+## ⬇️ Download JACKY AI v8.6
+
+- 🪟 **Windows PC Setup:** [JACKY_AI_Setup.exe](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Setup.exe)
+- 📱 **Android Phone APK:** [JACKY_AI_Phone_Android16.apk](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Phone_Android16.apk)
+- 📦 **All downloads / release page:** [JACKY AI v8.6 release](https://github.com/rajamass/JACKY-AI/releases/tag/v8.6)
+- 🌐 **Website:** [jacky-ai.netlify.app/#download](https://jacky-ai.netlify.app/#download)
+
+
+
+
 > **NEW — Android app 8.6:** "Stop" works, YouTube plays, scheduled tasks. See [Chapter 08 — Download](#chapter-08--download) below.
 
----
 
+---
 ## Chapter 01 — Standby: Talk to your PC. It talks back.
 
 JACKY is a voice assistant for Windows. It replies aloud through Google Gemini Live, launches apps, explains things on screen and writes code — and it checks with you before touching anything.
