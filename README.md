@@ -1,3 +1,9 @@
+## New Version - 2026.12.25 (Windows PC)
+
+New Windows PC update: Dynamic Island, sleep eyes/wake, full-screen analyze, Notepad dictation, Calendar, Spotify, and bug fixes. Download the proper 32 MB Setup.exe from the [v2026.12.25 release](https://github.com/rajamass/JACKY-AI/releases/tag/v2026.12.25).
+
+---
+
 <div align="center">
 
 # JACKY AI
