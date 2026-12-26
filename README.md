@@ -1,3 +1,11 @@
+## New Version - Android 6.8 (Phone + Tablet)
+
+Jacky Android **6.8** is live: installs as an update to the existing Jacky phone/tablet app (same package and signing key, versionCode 28). Old Round Core Prism UI + Dynamic Island restored, Settings/Control/Calls/History/Permissions, assistant/wake + Gemini Live, visible Features & Settings, on-device Gemma engine bundled (model downloads in-app).
+
+- Download: https://jacky-ai.netlify.app
+- Release: https://github.com/rajamass/JACKY-AI/releases/tag/android-v6.8
+- Note: if you installed the separate 6.6/6.7 app, uninstall that one first.
+
 ## New Version - 2026.12.26 (Windows PC)
 
 New Windows PC update: all options in one compact panel with a labelled Jacky Settings section, Automation (Always Allow / Ask Me) and Startup settings, status/blink/FPS fixes, Pilot fixes, universal file search with a 245-app catalog, Island Widgets that save, screen-analysis ANALYSING card, and self-repair/update/health checks. Download the proper 32 MB Setup.exe from the [v2026.12.26 release](https://github.com/rajamass/JACKY-AI/releases/tag/v2026.12.26) or the [website](https://jacky-ai.netlify.app/#download).
