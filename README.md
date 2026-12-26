@@ -12,6 +12,12 @@ New Windows PC update: all options in one compact panel with a labelled Jacky Se
 
 ---
 
+## New Version - Android 6.7 (Phone + Tablet)
+
+Android 6.7 (versionCode 27, 65 MB APK, same APK for phone and tablet): on-device Gemma engine bundled (LiteRT-LM; the Gemma model itself downloads inside the app, it is not in the APK), plus bug fixes for update install, exact-alarm reminders, edge-to-edge screens, predictive back, Pilot exact taps and safety checks, routines, memory protection and real streaming replies. Phone brain, instant commands, Pilot, camera, QR pairing, PC link, voice, calls and Prism are kept. Tested with unit tests, lint and simulated (Robolectric) Android 14, 15 and 16 runs; a real phone install test is still pending. Gemini: use your own Gemini API key (free or paid, from Google AI Studio); it is stored encrypted on your device with Android Keystore. Download from the [android-v6.7 release](https://github.com/rajamass/JACKY-AI/releases/tag/android-v6.7) or the [website](https://jacky-ai.netlify.app/#download). SHA-256: `a028adefb7da29951fe8fa3a81882257c1f712a94f83b712c6f49c0547d402a8` (65,038,155 bytes).
+
+---
+
 <div align="center">
 
 # JACKY AI
@@ -33,14 +39,14 @@ New Windows PC update: all options in one compact panel with a labelled Jacky Se
 ## ⬇️ Download JACKY AI v8.6
 
 - 🪟 **Windows PC Setup:** [JACKY_AI_Setup.exe](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Setup.exe)
-- 📱 **Android Phone APK:** [JACKY_AI_Phone_Android16.apk](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Phone_Android16.apk)
+- 📱 **Android Phone/Tablet APK 6.7:** [JACKY_AI_Android_6.7.apk](https://github.com/rajamass/JACKY-AI/releases/download/android-v6.7/JACKY_AI_Android_6.7.apk) (65 MB, same APK for phone and tablet)
 - 📦 **All downloads / release page:** [JACKY AI v8.6 release](https://github.com/rajamass/JACKY-AI/releases/tag/v8.6)
 - 🌐 **Website:** [jacky-ai.netlify.app/#download](https://jacky-ai.netlify.app/#download)
 
 
 
 
-> **NEW — Android app 8.6:** "Stop" works, YouTube plays, scheduled tasks. See [Chapter 08 — Download](#chapter-08--download) below.
+> **NEW — Android app 6.7:** on-device Gemma engine bundled (model downloads in-app), many bug fixes, proper release build. See [Chapter 08 — Download](#chapter-08--download) below.
 
 
 ---
@@ -204,7 +210,7 @@ The phone app opens on one round core whose colour, glow and movement follow wha
 
 **[Download phone app](https://jacky-ai.netlify.app/#download)** · [Android setup guide](https://jacky-ai.netlify.app/#setup)
 
-`SHA-256 efa57aaf9b86288c9a4a30ab16e8beebf36e0d8608966c24d9c2b9c736aac395`
+`SHA-256 a028adefb7da29951fe8fa3a81882257c1f712a94f83b712c6f49c0547d402a8`
 
 #### 📟 Android tablet — companion
 
@@ -217,9 +223,9 @@ The phone app opens on one round core whose colour, glow and movement follow wha
 
 **[Download tablet app](https://jacky-ai.netlify.app/#download)** · [Android setup guide](https://jacky-ai.netlify.app/#setup)
 
-`SHA-256 25a1ac2c47b7c75ed596f95e092bc099f3a3f579501be59cdbf9e51aa4570469`
+`SHA-256 a028adefb7da29951fe8fa3a81882257c1f712a94f83b712c6f49c0547d402a8`
 
-**New in Android 8.6:** say "stop" (or "niruthu", "podhum") and JACKY stops at once, then carries on normally. "Play <song> on YouTube" now really plays it. Schedule tasks — "at 7 pm call Amma", "every day at 6 am tell me the weather". Messages are written in Tanglish, differently-spelled names are matched (JACKY asks "Do you mean…?" when unsure), WhatsApp voice notes record reliably, and the app tells you when an update is ready — tap Update and it installs. Also in Android 8.5: real phone and WhatsApp calls, WhatsApp texts and voice notes, Swiggy and Zomato order tracking, phone settings step by step (never pay, delete or reset), a liquid-glass island and realme Live Alerts.
+**New in Android 6.7:** on-device Gemma engine is bundled in the app (the Gemma model itself downloads inside the app, it is not in the APK), plus many bug fixes: update install, exact-alarm reminders, edge-to-edge screens, predictive back, Pilot exact taps and safety checks, routines, memory protection and real streaming replies. Everything from before is kept: QR pairing, PC link, voice, calls, Prism, phone brain, instant offline commands, weather/news/search, camera vision, Pilot with STOP bar and teach/replay, update checker. Tested with unit tests, lint and simulated Android 14, 15 and 16 runs; a real phone install test is still pending. Gemini: use your own Gemini API key (free or paid, from Google AI Studio); it is stored encrypted on your device with Android Keystore.
 
 > The Windows installer is not code-signed yet, so SmartScreen may warn you. Compare the file's SHA-256 with the one above before you run it.
 
@@ -227,7 +233,9 @@ The phone app opens on one round core whose colour, glow and movement follow wha
 
 - [`JACKY_AI_Setup.exe`](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Setup.exe) — Windows PC setup (26.6 MB)
 - [`JACKY_AI_Phone_Android16.apk`](https://github.com/rajamass/JACKY-AI/releases/download/v8.6/JACKY_AI_Phone_Android16.apk) — Android phone app (28.7 MB)
-- Release page: [JACKY AI v8.6 — Windows Setup](https://github.com/rajamass/JACKY-AI/releases/tag/v8.6)
+- [`JACKY_AI_Android_6.7.apk`](https://github.com/rajamass/JACKY-AI/releases/download/android-v6.7/JACKY_AI_Android_6.7.apk) — Android 6.7 phone/tablet app (65 MB)
+
+- Release page: [JACKY AI v8.6 — Windows Setup](https://github.com/rajamass/JACKY-AI/releases/tag/v8.6) · [Android 6.7 release](https://github.com/rajamass/JACKY-AI/releases/tag/android-v6.7)
 
 ---
 
