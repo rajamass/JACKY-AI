@@ -8,6 +8,12 @@ Jacky Android **6.8** is live: installs as an update to the existing Jacky phone
 
 ## New Version - 2026.12.26 (Windows PC)
 
+## New Version - Android 6.9 (Phone + Tablet)
+
+Android 6.9: installs as an update to the existing Jacky app (same package and signing key, versionCode 29). Premium liquid-glass FEATURES entry integrated in the Round Core screen (old floating button removed, extra VOICE pill removed from main row - voice toggle in connection sheet), shortcut chips below the core (Weather/News/Battery/Torch/YouTube/Pilot/Chat), small WAKE and STOP buttons, PHOTO upload + analyze (gallery photo, cloud vision key needed), Dynamic Island no longer inside the app - smaller island only outside over other apps/home, Pilot + all Features sheets kept and restyled premium glass. Real phone install/UI test pending.
+
+Download: [android-v6.9 release](https://github.com/rajamass/JACKY-AI/releases/tag/android-v6.9) or [website](https://jacky-ai.netlify.app/#download). Phone SHA-256: `818875da00bcb7cc6e02572e06042faedc06794ff0a273356cb251a5e16c9b0e` (64,355,116 bytes). Tablet SHA-256: `b5e235bced8469f9a7e672bae235d901dbd3e619a44072a67ed741af8493b72e` (64,355,096 bytes).
+
 New Windows PC update: all options in one compact panel with a labelled Jacky Settings section, Automation (Always Allow / Ask Me) and Startup settings, status/blink/FPS fixes, Pilot fixes, universal file search with a 245-app catalog, Island Widgets that save, screen-analysis ANALYSING card, and self-repair/update/health checks. Download the proper 32 MB Setup.exe from the [v2026.12.26 release](https://github.com/rajamass/JACKY-AI/releases/tag/v2026.12.26) or the [website](https://jacky-ai.netlify.app/#download).
 
 ---
