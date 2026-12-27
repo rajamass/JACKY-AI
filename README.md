@@ -1,5 +1,11 @@
 ## New Version - Android 6.8 (Phone + Tablet)
 
+## Android 6.10 CORRECTED (Phone + Tablet, same 6.10)
+
+Android 6.10 CORRECTED (same 6.10 version, versionCode 31 so existing 6.10 phones get it as an in-place update). Photo/camera analyze now uses your already-saved Gemini key automatically - no asking again (root cause: two separate key stores, now unified). Features cleaned: duplicate Settings/My PC/Activity clutter removed (Settings stays on the main screen). Create tools are real: create PDF, document, note, table/CSV, presentation outline, image poster, image prompt, summary, translation, email draft and dark mode - each gives a real openable/shareable file, also by chat command (create pdf about ...). Full liquid-glass buttons/chips/tiles/inputs/cards everywhere (pill, diagonal gradient, sweep rim, sheen, press sink/scale, soft shadow, white text on thick dark), Round Core identity kept. Keeps WAKE/STOP/PHOTO/FEATURES, shortcut chips, update pill/dialog, island outside the app. Same package and signing key. Real phone install/UI test pending.
+
+Download: [android-v6.10 release](https://github.com/rajamass/JACKY-AI/releases/tag/android-v6.10) or [website](https://jacky-ai.netlify.app/#download). Phone SHA-256: `589b95558593c8548b3ad147982e5ac9cc73cc605129ad7e61b94b392af6427a` (64,371,548 bytes). Tablet SHA-256: `1fabb3e9682efce840e964638f517b846c7dd991d8c7a51f6fe88f4b67c8fb98` (64,371,532 bytes).
+
 ## New Version - Android 6.10 (Phone + Tablet)
 
 Android 6.10: update notice inside the app (owner request 2026-12-27). Opening or returning to Jacky checks the website every time (old 6-hour wait removed) and a newer version shows an UPDATE pill on the main screen plus a dialog; the notice is remembered across app restarts and offline. One tap downloads the correct phone/tablet APK, verifies SHA-256 and opens Android's install confirmation. Features > Updates now also picks the correct phone/tablet APK. Installs as an update to the existing Jacky app (same package and signing key, versionCode 30). Keeps 6.9 premium FEATURES, shortcut chips, WAKE/STOP, PHOTO analyze, island outside the app. Real phone install/UI test pending.
