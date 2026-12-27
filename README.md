@@ -1,5 +1,11 @@
 ## New Version - Android 6.8 (Phone + Tablet)
 
+## New Version - Android 6.10 (Phone + Tablet)
+
+Android 6.10: update notice inside the app (owner request 2026-12-27). Opening or returning to Jacky checks the website every time (old 6-hour wait removed) and a newer version shows an UPDATE pill on the main screen plus a dialog; the notice is remembered across app restarts and offline. One tap downloads the correct phone/tablet APK, verifies SHA-256 and opens Android's install confirmation. Features > Updates now also picks the correct phone/tablet APK. Installs as an update to the existing Jacky app (same package and signing key, versionCode 30). Keeps 6.9 premium FEATURES, shortcut chips, WAKE/STOP, PHOTO analyze, island outside the app. Real phone install/UI test pending.
+
+Download: [android-v6.10 release](https://github.com/rajamass/JACKY-AI/releases/tag/android-v6.10) or [website](https://jacky-ai.netlify.app/#download). Phone SHA-256: `091a21911fbaacfb59cb78cc53b266ed3c44e2f4761df1cd2d337814b018dbe5` (64,355,116 bytes). Tablet SHA-256: `c72aa330982589b9a6159f905e71e9565429e23ca4605b3fd560207e51cdae61` (64,355,100 bytes).
+
 Jacky Android **6.8** is live: installs as an update to the existing Jacky phone/tablet app (same package and signing key, versionCode 28). Old Round Core Prism UI + Dynamic Island restored, Settings/Control/Calls/History/Permissions, assistant/wake + Gemini Live, visible Features & Settings, on-device Gemma engine bundled (model downloads in-app).
 
 - Download: https://jacky-ai.netlify.app
