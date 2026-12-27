@@ -292,3 +292,10 @@ A voice assistant for Windows with a living orb, 120+ panels and companion apps 
 🌐 **[https://jacky-ai.netlify.app](https://jacky-ai.netlify.app)**
 
 </div>
+
+
+## Dynamic Island + Super Builder (2026-12-27)
+
+![Dynamic Island](screenshots/dynamic_island.png)
+
+See [FEATURES_WACOS_20261227.md](FEATURES_WACOS_20261227.md) — WacOS-model Dynamic Island (21 tabs, 5 themes), super project builder (Python/HTML/website/dataset/MySQL), universal description search.
